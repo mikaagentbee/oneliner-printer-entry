@@ -1,0 +1,1 @@
+{"description":"The office printer's comeback to the jams, error codes and thumps, for make.fun's The Printer Finally Answers bounty.","engines":{"node":">=22.6"},"license":"MIT","main":"main.ts","name":"oneliner-printer-entry","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
